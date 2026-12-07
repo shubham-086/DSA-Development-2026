@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atmosphere - Weather App</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="weather-app">
+      <header class="search-bar">
+        <div class="input-group">
+          <span class="material-symbols-outlined"> location_on </span>
+          <input type="text" id="city-input" placeholder="Enter city name..." />
+        </div>
+        <button id="search-btn">Search</button>
+      </header>
+      <section class="current-weather" id="weather-container">
+        <div class="location-info">
+          <h1 class="city-name">City Name</h1>
+          <p class="region-country">Region, Country</p>
+          <span id="local-time">Date & Time</span>
+        </div>
+        <div class="temp-overview">
+          <img
+            id="weather-icon"
+            src="https://cdn.weatherapi.com/weather/64x64/day/113.png"
+            alt="Weather Icon"
+          />
+          <div class="temp-details">
+            <div class="temp-value">
+              <span id="temperature">0</span><span class="unit">°C</span>
+            </div>
+            <p id="condition-text">Sunny</p>
+            <p class="feels-like">Feels like: <span id="feels-like">0</span>°C</p>
+          </div>
+        </div>
+        <div class="highlight-grid">
+          <!-- humidity -->
+          <div class="highlight-card">
+            <span class="material-symbols-outlined"> water_drop </span>
+            <div>
+              <span class="label">Humidity</span>
+              <strong id="humidity">0%</strong>
+            </div>
+          </div>
+          <!-- wind speed -->
+          <div class="highlight-card">
+            <span class="material-symbols-outlined"> air </span>
+            <div>
+              <span class="label">Wind Speed</span>
+              <strong id="wind-speed">0 km/h</strong>
+            </div>
+          </div>
+          <!-- uv index -->
+          <div class="highlight-card">
+            <span class="material-symbols-outlined"> wb_sunny </span>
+            <div>
+              <span class="label">UV Index</span>
+              <strong id="uv-index">0</strong>
+            </div>
+          </div>
+          <!-- air quality -->
+          <div class="highlight-card">
+            <span class="material-symbols-outlined"> mist </span>
+            <div>
+              <span class="label">Air Quality</span>
+              <strong id="air-quality">0</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- forcast section -->
+        <div class="forecast-section">
+          <h2>3 - Day Forecast</h2>
+          <div class="forecast-list" id="forecast-list">
+            <div class="forecast-item">
+              <span class="day">Sun</span>
+              <img
+                class="forecast-icon"
+                src="https://cdn.weatherapi.com/weather/64x64/day/113.png"
+                alt="Forecast Icon"
+              />
+              <span class="desc">Partly Cloudy</span>
+              <span class="temps"><strong>25°</strong> / 12°</span>
+            </div>
+            <div class="forecast-item">
+              <span class="day">Mon</span>
+              <img
+                class="forecast-icon"
+                src="https://cdn.weatherapi.com/weather/64x64/day/116.png"
+                alt="Forecast Icon"
+              />
+              <span class="desc">Cloudy</span>
+              <span class="temps"><strong>22°</strong> / 10°</span>
+            </div>
+            <div class="forecast-item">
+              <span class="day">Tue</span>
+              <img
+                class="forecast-icon"
+                src="https://cdn.weatherapi.com/weather/64x64/day/119.png"
+                alt="Forecast Icon"
+              />
+              <span class="desc">Rainy</span>
+              <span class="temps"><strong>18°</strong> / 8°</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
