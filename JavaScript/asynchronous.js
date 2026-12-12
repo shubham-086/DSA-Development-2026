@@ -43,10 +43,18 @@ async function third() {
   );
 }
 
+first()
+  .then(() => second().then(() => third()))
+  .catch(() => console.log("Error in first function"));
+
 async function showData() {
-  await first();
-  await second();
-  await third();
+  try {
+    await first();
+    await second();
+    await third();
+  } catch (error) {
+    console.log("Error in showData function");
+  }
 }
 
 showData();
