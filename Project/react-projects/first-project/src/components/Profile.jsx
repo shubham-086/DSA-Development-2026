@@ -1,19 +1,5 @@
-const user = {
-  name: "Natasha",
-  imgUrl: "https://react.dev/images/docs/scientists/yXOvdOSs.jpg",
-  imageSize: 120,
-};
+import Avatar from "./Avatar";
 
 export default function Profile() {
-  return (
-    <div>
-      <h1>{user.name}</h1>
-      <img
-        className="avatar"
-        src={user.imgUrl}
-        alt={"photo of " + user.name}
-        style={{ width: user.imageSize, height: user.imageSize }}
-      />
-    </div>
-  );
+  return <Avatar person={{ name: "Lin Lanying", imageId: "1bX5QH6" }} size={100} />;
 }
