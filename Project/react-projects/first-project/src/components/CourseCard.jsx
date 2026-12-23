@@ -1,9 +1,12 @@
-const CourseCard = ({ courseDetails, children }) => {
+const CourseCard = (props) => {
   return (
     <div className="card">
-      <h2>{courseDetails.title}</h2>
-      <h3>Duration: {courseDetails.duration} months</h3>
-      {children}
+      <h2>{props.courseDetails.title}</h2>
+      <h3>Duration: {props.courseDetails.duration} months</h3>
+      {props.children}
+      <button onClick={() => props.setIsEnrolled(true)}>
+        {props.isEnrolled ? "Enrolled" : "Enroll Now"}
+      </button>
     </div>
   );
 };

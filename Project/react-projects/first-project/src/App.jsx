@@ -1,5 +1,6 @@
 // import Profile from "./components/Profile";
 
+import { useState } from "react";
 import CourseCard from "./components/CourseCard";
 
 const courseDetails = {
@@ -7,12 +8,19 @@ const courseDetails = {
   duration: 6,
   isLive: false,
 };
+
 function App() {
+  const [isEnrolled, setIsEnrolled] = useState(false);
+  console.log(isEnrolled);
   return (
     <div>
       <h1>Welcome to my app</h1>
       {/* <Profile /> */}
-      <CourseCard courseDetails={courseDetails}>
+      <CourseCard
+        courseDetails={courseDetails}
+        isEnrolled={isEnrolled}
+        setIsEnrolled={setIsEnrolled}
+      >
         <Badge />
       </CourseCard>
     </div>
